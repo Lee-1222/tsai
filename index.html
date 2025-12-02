@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蔡英文在台灣後民主化政治歷程中的性別挑戰與回應(1998-2024)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft JhengHei', 'PingFang TC', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #2a2a3e;
+            overflow-x: hidden;
+        }
+
+        .bg-animation {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: #1a1a2e;
+            opacity: 0.1;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* 標題區域 - 無漸層 */
+        .hero-section {
+            background: #4a4a6a;
+            padding: 80px 40px;
+            text-align: center;
+            border-radius: 20px;
+            margin-bottom: 50px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        h1 {
+            font-size: 2.8em;
+            color: white;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            line-height: 1.4;
+            position: relative;
+            z-index: 1;
+        }
+
+        .author {
+            font-size: 1.2em;
+            color: rgba(255,255,255,0.9);
+            font-style: italic;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* 內容卡片 */
+        .content-card {
+            background: white;
+            padding: 50px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* 報紙標題樣式 */
+        .newspaper-headline {
+            font-family: 'Georgia', serif;
+            background: #f4f1e8;
+            border: 3px solid #333;
+            padding: 30px;
+            margin: 40px 0;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .newspaper-headline::before {
+            content: "重要觀點";
+            position: absolute;
+            top: -15px;
+            left: 30px;
+            background: #333;
+            color: white;
+            padding: 5px 15px;
+            font-size: 0.8em;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .newspaper-headline h4 {
+            font-size: 1.8em;
+            color: #333;
+            border-bottom: 2px solid #333;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+            font-weight: bold;
+            text-align: center;
+            padding-left: 0;
+        }
+
+        .newspaper-headline p {
+            font-size: 1.1em;
+            line-height: 1.9;
+            color: #222;
+        }
+
+        /* 引言對話框 - 無漸層 */
+        .quote-bubble {
+            background: #e57373;
+            color: white;
+            padding: 25px 30px;
+            border-radius: 20px;
+            margin: 30px 0;
+            position: relative;
+            box-shadow: 0 8px 20px rgba(229, 115, 115, 0.3);
+            font-size: 1.15em;
+            line-height: 1.8;
+        }
+
+        .quote-bubble::before {
+            content: "💬";
+            font-size: 2em;
+            position: absolute;
+            top: -20px;
+            left: 30px;
+        }
+
+        .quote-bubble::after {
+            content: "";
+            position: absolute;
+            bottom: -15px;
+            left: 50px;
+            width: 0;
+            height: 0;
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-top: 15px solid #e57373;
+        }
+
+        .quote-bubble p {
+            text-indent: 0;
+            color: white;
+            margin: 0;
+        }
+
+        .quote-author {
+            text-align: right;
+            font-style: italic;
+            margin-top: 15px;
+            opacity: 0.9;
+            font-size: 0.95em;
+        }
+
+        /* 時間軸設計 - 無漸層 */
+        .timeline {
+            position: relative;
+            padding: 40px 0;
+            margin: 50px 0;
+        }
+
+        .timeline::before {
+            content: "";
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: #6a7ba2;
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            width: 45%;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-left: 55%;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-right: 55%;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            top: 30px;
+            width: 20px;
+            height: 20px;
+            background: #6a7ba2;
+            border: 4px solid white;
+            border-radius: 50%;
+            transform: translateX(-50%);
+            box-shadow: 0 0 0 4px rgba(106, 123, 162, 0.2);
+            z-index: 2;
+        }
+
+        .timeline-year {
+            background: #6a7ba2;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        /* 背景主題區塊 - 無漸層 */
+        .theme-section {
+            background-size: cover;
+            background-position: center;
+            padding: 30px;
+            position: relative;
+            border-radius: 15px;
+        }
+
+        .theme-section::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+        }
+
+        .theme-section-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .theme-section.period-1 {
+            background: #fcb69f;
+        }
+
+        .theme-section.period-2 {
+            background: #fed6e3;
+        }
+
+        .theme-section.period-3 {
+            background: #a6c1ee;
+        }
+
+        .theme-section.period-4 {
+            background: #f5576c;
+        }
+
+        /* 圖片佔位區 - 無漸層 */
+        .image-placeholder {
+            width: 100%;
+            height: 300px;
+            background: #6a7ba2;
+            border-radius: 15px;
+            margin: 30px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.3em;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .image-placeholder::before {
+            content: "📷";
+            font-size: 4em;
+            opacity: 0.3;
+            position: absolute;
+        }
+
+        h2 {
+            font-size: 2.2em;
+            color: #1a1a1a;
+            margin-top: 0;
+            margin-bottom: 30px;
+            padding: 12px 20px;
+            background: #f2f2f2;
+            border-radius: 6px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        h3 {
+            font-size: 1.6em;
+            color: #4a4a6a;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-left: 20px;
+            position: relative;
+            border-left: 5px solid #6a7ba2;
+        }
+
+        h4 {
+            font-size: 1.3em;
+            color: #546e7a;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding-left: 0;
+            font-weight: 600;
+        }
+
+        h5 {
+            font-size: 1.2em;
+            color: white;
+            margin-top: 0;
+            margin-bottom: 15px;
+            padding-left: 0;
+            font-weight: 600;
+        }
+
+        p {
+            text-indent: 2em;
+            margin-bottom: 15px;
+            font-size: 1.05em;
+            text-align: justify;
+            color: #444;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* 統計卡片 - 無漸層 */
+        .stats-card {
+            background: #6a7ba2;
+            padding: 30px;
+            border-radius: 15px;
+            color: white;
+            margin: 30px 0;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(106, 123, 162, 0.3);
+        }
+
+        .stats-number {
+            font-size: 3em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .stats-label {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        /* 目錄導航 - 無漸層 */
+        .toc {
+            background: #f2f2f2;
+            padding: 35px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .toc h3 {
+            margin-top: 0;
+            color: #333;
+            padding-left: 0;
+            border: none;
+            font-size: 1.8em;
+        }
+
+        .toc h3::before {
+            content: "📑 ";
+        }
+
+        .toc ul {
+            list-style: none;
+            padding-left: 20px;
+        }
+
+        .toc li {
+            margin: 12px 0;
+        }
+
+        .toc a {
+            color: #333;
+            text-decoration: none;
+            transition: all 0.3s;
+            padding: 8px 15px;
+            display: inline-block;
+            border-radius: 5px;
+            font-size: 1.1em;
+        }
+
+        .toc a:hover {
+            background: rgba(0,0,0,0.06);
+            transform: translateX(6px);
+        }
+
+        /* Flipbook 小冊子（無漸層） */
+        .mini-book {
+            position: relative;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 15px;
+        }
+        .mini-book-viewport {
+            position: relative;
+            width: 100%;
+            height: 520px;
+            perspective: 1500px;
+        }
+        .mini-book-cover {
+            position: absolute;
+            top: -30px;
+            right: -30px;
+            width: 160px;
+            height: 120px;
+            background: #fafafa url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120"><rect width="160" height="120" rx="10" ry="10" fill="%23fafafa" stroke="%23999"/><line x1="20" y1="20" x2="140" y2="20" stroke="%23666"/><line x1="20" y1="40" x2="140" y2="40" stroke="%23666"/><line x1="20" y1="60" x2="140" y2="60" stroke="%23666"/><line x1="20" y1="80" x2="140" y2="80" stroke="%23666"/><line x1="20" y1="100" x2="140" y2="100" stroke="%23666"/></svg>') center/cover no-repeat;
+            border: 1px solid #bbb;
+            border-radius: 10px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+        }
+        .mini-book-page {
+            position: absolute;
+            inset: 0;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            padding: 30px 35px;
+            transform-origin: left center;
+            backface-visibility: hidden;
+            transition: transform 0.6s ease, opacity 0.4s ease;
+            overflow: hidden;
+        }
+        .mini-book-page.hidden {
+            opacity: 0;
+            pointer-events: none;
+            transform: rotateY(-180deg);
+        }
+        .mini-book-page.current {
+            opacity: 1;
+            transform: rotateY(0deg);
+        }
+        .mini-book-page h4 {
+            margin-bottom: 20px;
+            color: #333;
+            font-size: 1.5em;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+        }
+        .mini-book-page .page-content {
+            height: calc(100% - 80px);
+            overflow-y: auto;
+            padding-right: 10px;
+        }
+        .mini-book-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-top: 20px;
+        }
+        .mini-book-nav .btn {
+            background: #333;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            padding: 12px 18px;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            font-size: 1.1em;
+            transition: all 0.3s;
+        }
+        .mini-book-nav .btn:hover:not(:disabled) {
+            background: #555;
+            transform: translateY(-2px);
+        }
+        .mini-book-nav .btn:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+        }
+        .mini-book-indicator {
+            color: #333;
+            background: #e9e9e9;
+            border: 1px solid #d0d0d0;
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: bold;
+        }
+
+        /* 響應式設計 */
+        @media (max-width: 968px) {
+            .timeline::before {
+                left: 30px;
+            }
+
+            .timeline-item:nth-child(odd) .timeline-content,
+            .timeline-item:nth-child(even) .timeline-content {
+                width: calc(100% - 80px);
+                margin-left: 80px;
+                margin-right: 0;
+            }
+
+            .timeline-dot {
+                left: 30px;
+            }
+
+            .theme-section {
+                padding: 30px 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .content-card {
+                padding: 30px 20px;
+            }
+
+            .hero-section {
+                padding: 60px 20px;
+            }
+
+            h1 {
+                font-size: 1.8em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+                padding: 15px 20px;
+            }
+
+            h3 {
+                font-size: 1.3em;
+            }
+
+            .newspaper-headline {
+                padding: 20px;
+            }
+
+            .newspaper-headline h4 {
+                font-size: 1.3em;
+            }
+
+            .image-placeholder {
+                height: 200px;
+            }
+
+            .mini-book-viewport {
+                height: 450px;
+            }
+
+            .mini-book-cover {
+                width: 120px;
+                height: 90px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-animation"></div>
+    
+    <div class="container">
+        <div class="hero-section">
+            <h1>蔡英文在台灣後民主化政治歷程中<br>的性別挑戰與回應(1998-2024)</h1>
+            <div class="author">社會二 B12305019 李芸熏</div>
+        </div>
+
+        <div class="content-card">
+            <div class="toc">
+                <h3>目錄</h3>
+                <ul>
+                    <li><a href="#section1">一、研究動機</a></li>
+                    <li><a href="#section2">二、具體歷史脈絡分析</a></li>
+                    <li><a href="#section3">三、總結：性別政治的歷史演進</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="content-card">
+            <div class="section" id="section1">
+                <h2>一、研究動機</h2>
+                
+                <div class="image-placeholder">
+                    <span>台灣女性政治參與歷程</span>
+                </div>
+                
+                <h3>(一) 問題意識</h3>
+                <p>隨民主化和婦女運動的推進，台灣女性相較過去更常於政治場域現身，性別歧視與父權結構卻仍深刻烙映於社會，尤其在和傳統認定之陰性氣質相違的政治領域，更顯著作用。於權力分配的場域，女性政治人物面臨著因性別身份帶來的多重挑戰，包括更高標準的要求、能力的質疑，以及性別化的批評，顯示出性別平權進程的矛盾。</p>
+                
+                <div class="quote-bubble">
+                    <p>「媒體在形塑女性領袖形象時，往往以性別化的方式報導其外貌、婚姻狀態或行為特質，反映並強化了社會中對女性領袖的刻板印象與期待。」</p>
+                </div>
+                
+                <p>蔡英文作為台灣首位女性總統，其政治生涯成為檢視性別與政治交錯的重要窗口。媒體在形塑她的領袖形象時，往往以性別化的方式報導其外貌、婚姻狀態或行為特質，反映並強化了社會中對女性領袖的刻板印象與期待，不僅影響選民對女性領袖的認知，也成為父權結構再生產的重要途徑。</p>
+                
+                <div class="newspaper-headline">
+                    <h4>研究核心</h4>
+                    <p>本研究從歷史脈絡出發，以蔡英文的政治生涯為例，透過媒體敘事，檢視性別框架和厭女情節如何存續、變形並作用於政治場域，揭示台灣社會性別平權進程的歷史張力與未來挑戰。</p>
+                </div>
+
+                <h3>(二) 性別與政治的歷史背景</h3>
+                <p>女性從政面臨的困境，除社會位置致使的資源不足，再者就是文化賦予的刻板性別角色，而後者是相較前者更難透過政府資金、技術或政策的援助，就能一蹴可及地改變。限女性於刻板性別角色的，是從過去延續至今的思想與結構，以下將略述時代演變，說明蔡英文所承襲的時代背景與限制。</p>
+
+                <h4>1. 女性政治的時代演進</h4>
+                
+                <div class="stats-card">
+                    <div class="stats-number">1949-2024</div>
+                    <div class="stats-label">台灣女性政治參與 75 年歷程</div>
+                </div>
+                
+                <p>1949-1970年間黨國體制下，國民黨部中央設有婦女團體，主導著婦女運動。於兩岸的敵對關係的大背景下，官方組織婦運的主要目的，是在動員女性成為賢妻良母以維繫社會穩定，要求將「國」視為「家」一般奉獻。此時婦女運動並非為求女性解放，而是以此對婦女進行社會教化，形塑「忠黨愛國的賢妻良母」模範。此時，婦女運動附屬於國族抗爭之下，只作為工具性存在，內涵不在關心女性權益或回應其需求。婦女仍囿於其傳統性別角色，責任範圍只在家庭中的相夫教子。</p>
+                
+                <div class="quote-bubble">
+                    <p>「先做人，再做男人或女人」</p>
+                    <div class="quote-author">— 呂秀蓮，新女性主義提倡者</div>
+                </div>
+                
+                <p>1970年，台灣於外交受挫，政治亟欲重建民眾信心，十大建設帶來經濟上的轉變，台灣婦女開始被鼓勵進入經濟領域，增加家庭收入。然而，官方雖鼓勵、賦予女性更多活動空間，卻不過是從「軍事動員」轉向「經濟動員」，婦女的「進步」仍是工具性的。反觀民間，留學歐美的台灣女性將西方第二波婦女人權運動引進，由呂秀蓮提倡的新女性主義：「先做人，再做男人或女人」為主導，挑戰著政府將女性限縮於傳統性別身份的動員，台灣非官方婦運於此時萌芽。</p>
+                <p>至1980年後，承襲呂秀蓮，主導單位《婦女新知》持續主張「不能因兩性差異而否定女性的發展能力」，輔佐此時諸多婦女團體成立。解嚴後，在允許結社的體制、蓬勃發展的公民社會中，婦女團體於「性別平權」的大框架下，以各自的階級、職業或關懷目標成立，造就今日婦運多元發展的面貌，也為女性開拓活動空間。</p>
+
+                <h4>2. 參政權發展</h4>
+                <p>後期婦女團體介入政治，或可見婦女意識到一切追求的最終皆落實在此。1945-2000年間，婦女參政空間隨著民主成長，下文以1986解嚴前後做區分，稍加敘述時代背景演變。</p>
+                <p>1945-1986年間，體制內的婦女政策都由官方三大婦女團體主導，旨在將婦女作為人力資源，提升傳統角色之重要性，但反而可說強化婦女與私領域的綁定，造成此時期婦女參政的阻礙。婦女特質被視為與政治志業不符，此時有資源、機會參與選舉的，多是受難者家屬、政治家族接班人、嫁入政治世家或有政治人物先生等背景因素，常只是家族或利益團體所推出的代言人，而無太多獨立的主張。雖然威權體制下，並未對男女做出差異的限制，但黨國以安定國家為大目標推行之政策，正與傳統父權社會相合，限制女性在公領域的現身，致使參政權的不平等。</p>
+                <p>1987解嚴後，政黨政治和選民期待的變化下，女性政治人物的形象開始有所轉變。除了積極擺脫對男性政治人物的依靠，經營「獨立型」候選人的形象，女性候選人也多向其性別身分靠攏，以「女性立委」的角色特別關注婦女、幼童或福利等議題。體制外逐漸專業化的婦女，為推動具體目標，也與這些候選人聯合，增加了婦女聲音於公領域的能見度。</p>
+
+                <h4>3. 歷時性總結</h4>
+                <p>綜上所述，台灣女性政治參與的歷程，從國家主導的工具性角色到多元議題的自主參與，逐步增加女性在公領域的能見度與影響力然而，性別刻板印象和厭女結構的延續，仍為女性政治人物參政設下許多隱形障礙。蔡英文自1990年代初入政壇，受益於民主化的政治空間拓展，以及婦運帶來的性別價值，其政治生涯體現了性別政治的歷史張力，也成為反思性別平權進程的關鍵案例。</p>
+            </div>
+        </div>
+
+        <div class="content-card">
+            <div class="section" id="section2">
+                <h2>二、具體歷史脈絡分析</h2>
+
+                <h3>(一) 研究材料與架構</h3>
+                <p>本研究將以蔡英文政治生涯的階段性職位為劃分基礎，追溯其政治軌跡中的性別挑戰與應對策略。一方面分析當女性政治人物隨著權力與聲量的增長，所面臨的性別壓力如何改變；另一方面，也透過個人經驗的變化，觀察台灣社會對女性領袖的期待與厭女情節如何隨時間推移而展現歷史性差異。</p>
+                
+                <div class="newspaper-headline">
+                    <h4>研究方法</h4>
+                    <p>主要分析史料為媒體報導，包含《聯合報》、《聯合晚報》和《經濟日報》，欲從媒體評價或轉述的言論，展示當時女性政治人物面對的刻板印象與敵意阻力。而分析將從「女性形象的性別框架」和「性別凝視與厭女敵意」兩方面切入。</p>
+                </div>
+
+                <h3>(二) 具體歷史脈絡演進</h3>
+
+                <!-- 小冊子翻頁：每個小標都是一頁 -->
+                <div class="mini-book" id="history-mini-book">
+                    <div class="mini-book-viewport">
+                        <div class="mini-book-cover" title="具體歷史脈絡演進"></div>
+
+                        <!-- Page 1: 1. 女性政治的時代演進 -->
+                        <section class="mini-book-page current" data-index="0">
+                            <h4>1. 女性政治的時代演進</h4>
+                            <div class="page-content">
+                                <p>1949-1970年間黨國體制下，官方婦運以社會教化為主，形塑「忠黨愛國的賢妻良母」；1970年代經濟動員取代軍事動員，女性活動空間增加但仍工具化；民間引入第二波婦運，呂秀蓮倡議「先做人，再做男人或女人」，解嚴後多元婦團在「性別平權」框架下蓬勃發展。</p>
+                                <div class="quote-bubble">
+                                    <p>「不能因兩性差異而否定女性的發展能力」</p>
+                                    <div class="quote-author">— 《婦女新知》主張</div>
+                                </div>
+                                <p>至1980年後，多元婦運與公民社會推進，女性在公領域的能見度與影響力持續提升。</p>
+                            </div>
+                        </section>
+
+                        <!-- Page 2: 2. 參政權發展 -->
+                        <section class="mini-book-page hidden" data-index="1">
+                            <h4>2. 參政權發展</h4>
+                            <div class="page-content">
+                                <p>1945-1986年間，官方三大婦團以女性為人力資源，強化女性與私領域的綁定，造成參政阻礙；威權體制雖未明文性別限制，但政策與父權結構相合，限制女性公領域現身。</p>
+                                <div class="newspaper-headline">
+                                    <h4>解嚴後的轉變</h4>
+                                    <p>1987後政黨政治與選民期待改變，女性候選人從依附男性走向「獨立型」，並以「女性立委」關注婦幼與福利議題；體制外專業化婦團與候選人聯合，提高女性聲音能見度。</p>
+                                </div>
+                                <p>女性參政由工具性走向自主化，政治舞台的角色逐步提高。</p>
+                            </div>
+                        </section>
+
+                        <!-- Page 3: 3. 歷時性總結 -->
+                        <section class="mini-book-page hidden" data-index="2">
+                            <h4>3. 歷時性總結</h4>
+                            <div class="page-content">
+                                <p>女性政治參與歷程由國家主導的工具性角色轉向多元議題的自主參與，能見度與影響力擴張；性別刻板與厭女結構仍設下隱形障礙。蔡英文政治生涯體現性別政治的歷史張力，為反思平權進程的關鍵案例。</p>
+                                <div class="quote-bubble">
+                                    <p>進步與反挫並存，性別框架變形而非消失。</p>
+                                </div>
+                                <p>女性於權力位置中仍需在性別期待與領導權威間平衡，回應「打性別牌」之指責與政策能力的雙重要求。</p>
+                            </div>
+                        </section>
+                    </div>
+                    <div class="mini-book-nav">
+                        <button class="btn" id="mb-prev" title="上一頁">◀</button>
+                        <div class="mini-book-indicator"><span id="mb-indicator">1 / 3</span></div>
+                        <button class="btn" id="mb-next" title="下一頁">▶</button>
+                    </div>
+                </div>
+
+                <h3>(三) 性別凝視與厭女敵意的交織</h3>
+                
+                <div class="image-placeholder">
+                    <span>性別攻擊與回應策略演變</span>
+                </div>
+
+                <!-- 第二個小冊子：性別凝視時期分析 -->
+                <div class="mini-book" id="gender-mini-book">
+                    <div class="mini-book-viewport">
+                        <div class="mini-book-cover" title="性別凝視與厭女敵意"></div>
+
+                        <!-- Page 1: 1998-2004時期 -->
+                        <section class="mini-book-page current" data-index="0">
+                            <h4>1998–2004：陸委會主席時期</h4>
+                            <div class="page-content">
+                                <div class="newspaper-headline">
+                                    <h4>老處女攻擊</h4>
+                                    <p>國民黨立委游月霞公開稱蔡英文為「老處女」，直言「連男人都不認識...一個嫁不出去的人一定心理上『有問題』」，直接將單身與能力掛鉤。蔡英文不對此多做回應。</p>
+                                </div>
+                                <p>媒體對她的私領域進行深入凝視，未婚身份成為焦點，常描繪作「小姑獨處」，並將這視為她能夠全心投入工作的原因，反映出社會對女性應兼顧家庭的傳統期待。</p>
+                            </div>
+                        </section>
+
+                        <!-- Page 2: 2004-2009時期 -->
+                        <section class="mini-book-page hidden" data-index="1">
+                            <h4>2004–2009：黨主席時期</h4>
+                            <div class="page-content">
+                                <div class="quote-bubble">
+                                    <p>「能否將民進黨的未來交給一位沒有結婚的小姐？」</p>
+                                    <div class="quote-author">— 辜寬敏</div>
+                                </div>
+                                <p>隨著蔡英文進入民進黨核心領導層，厭女情節聚焦於婚姻狀態。辜寬敏公開質疑，將女性是否結婚與政治能力掛鉤，暗示未婚女性缺乏對「家」的管理經驗，難以承擔政黨領導責任。蔡英文只是笑笑回應「以他的背景，可以理解」。</p>
+                            </div>
+                        </section>
+
+                        <!-- Page 3: 2010-2015時期 -->
+                        <section class="mini-book-page hidden" data-index="2">
+                            <h4>2010–2015：競選時期</h4>
+                            <div class="page-content">
+                                <p>競選期間，雖積極以「女人當家」強調女性領導優勢，但媒體對私領域關注更甚，民進黨前主席施明德甚至要求蔡英文「公開說明性向」。而在聲望較低靡時，反倒較無明顯厭女攻擊，證實「女性在非傳統領域的成功，反而引起更大的反制」。</p>
+                            </div>
+                        </section>
+
+                        <!-- Page 4: 2015-2024時期 -->
+                        <section class="mini-book-page hidden" data-index="3">
+                            <h4>2015–2024：總統任期</h4>
+                            <div class="page-content">
+                                <div class="newspaper-headline">
+                                    <h4>總統任期內的性別攻擊</h4>
+                                    <p>海協會理事稱蔡英文為「單身女政客」，批評她「詭譎多變」<br>
+                                    國民黨攻擊她未婚而「不了解父母心」<br>
+                                    吳敦義用「衰尾查某」一詞<br>
+                                    韓國瑜直言「蔡總統還沒當過兵」</p>
+                                </div>
+                                <p>當選首位女性總統後，未婚身份仍是攻擊焦點。蔡英文回應「穿裙子一樣可以做好三軍統帥，無論有沒有孩子，都不會減損想為下一代做事的心」。對韓國瑜言論，蔡英文要求「把話收回去」。</p>
+                            </div>
+                        </section>
+                    </div>
+                    <div class="mini-book-nav">
+                        <button class="btn" id="gb-prev" title="上一頁">◀</button>
+                        <div class="mini-book-indicator"><span id="gb-indicator">1 / 4</span></div>
+                        <button class="btn" id="gb-next" title="下一頁">▶</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-card">
+            <div class="section" id="section3">
+                <h2>三、總結：性別政治的歷史演進</h2>
+                
+                <div class="image-placeholder">
+                    <span>性別政治的過去、現在與未來</span>
+                </div>
+                
+                <p>從1980年至2024年，台灣社會對女性政治人物的接受，經歷了從排斥、有限接受到逐漸接納的過程。</p>
+                
+                <div class="quote-bubble">
+                    <p>早期：女性領袖因性別與家庭角色被質疑能力，蔡英文只是女性中的例外<br><br>
+                    中期：女性領袖以陰性特質、溫和領導方式被部分接受<br><br>
+                    後期：「辣台妹」形象創造，性別框架鬆動，女性領袖角色逐漸被重新定義</p>
+                </div>
+                
+                <p>早期，女性領袖因性別與家庭角色被質疑能力，受到強烈的性別框架限制，認為她們的性別特徵不適合領導角色，蔡英文只是女性中的例外。中期，女性領袖開始以陰性特質、溫和領導方式被部分接受。蔡英文在2004至2009年間塑造了兼具傳統女性和現代化領袖特質的「小龍女」形象。然而，儘管成功突破傳統政治領域的障礙，政治身份依舊被性別化地處理，媒體對她的描述總是強調與男性政治人物的區別，而這種被解讀為相對男性「個性溫和、手段柔軟」的區別，能被從優劣兩面評價，往往使之陷入兩難。</p>
+                
+                <p>到了2010，蔡英文開始更強調女性身分、突破性別框架，但仍需在突破與傳統期望之間找到微妙的平衡，兩次選舉失利或許表明當時台灣社會尚未完全準備好接受女性領導。最終，作為台灣首位女性總統，蔡英文創造出堅強果斷的「辣台妹」形象，性別框架有所鬆動，女性領袖的角色與可能性逐漸被重新定義。</p>
+                
+                <div class="newspaper-headline">
+                    <h4>應對策略的轉變</h4>
+                    <p>從低調迴避 → 積極回擊<br>
+                    早期：對「老處女」等羞辱保持沉默<br>
+                    後期：正面反駁性別歧視言論，挑戰性別框架限制</p>
+                </div>
+                
+                <p>面對厭女敵意，蔡英文的應對策略從低調迴避到積極回擊的顯著轉變，顯示女性政治人物在政壇中逐漸具備反擊性別化攻擊的能力與信心。早期，她選擇對「老處女」等羞辱性言論保持沉默，以避免引發更大爭議；隨著政治地位鞏固、性別平等價值受重視，蔡英文開始正面反駁性別歧視言論，如直指「未婚無子」、「不懂軍事」等性別化攻擊的荒謬與不當，呼籲社會重新審視政治語言中的性別偏見。策略的轉變，不僅挑戰了性別框架對女性政治人物的限制，也反映出台灣社會對性別議題的逐步正視與討論。</p>
+                
+                <div class="stats-card">
+                    <div class="stats-number">26年</div>
+                    <div class="stats-label">蔡英文政治生涯見證性別政治演變</div>
+                </div>
+                
+                <p>性別觀念鬆綁、進步的過程並非線性往前，女性政治人物仍不斷面臨進退維谷的兩難：在性別期待與領導權威之間平衡，在回應對性別意識的囑託與不被指責「打性別牌」、「太娘娘腔」之間權衡，在抵禦性別化攻擊與強調政策能力之間應對。女性於權力位置中仍舊難以擺脫傳統性別角色的社會期待，總面臨需具備陽剛的領袖氣質，同時不失女性特質以免遭受反感的雙重束縛。性別平等提升的同時，限制框架也隨之變形，進步與反挫同時發生，性別政治的歷史演進至今猶未完也。</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 第一個翻頁本：具體歷史脈絡演進
+        (function() {
+            const pages = document.querySelectorAll('#history-mini-book .mini-book-page');
+            const prevBtn = document.getElementById('mb-prev');
+            const nextBtn = document.getElementById('mb-next');
+            const indicator = document.getElementById('mb-indicator');
+            let currentPage = 0;
+
+            function updatePage() {
+                pages.forEach((page, index) => {
+                    if (index === currentPage) {
+                        page.classList.remove('hidden');
+                        page.classList.add('current');
+                    } else {
+                        page.classList.remove('current');
+                        page.classList.add('hidden');
+                    }
+                });
+
+                indicator.textContent = `${currentPage + 1} / ${pages.length}`;
+                prevBtn.disabled = currentPage === 0;
+                nextBtn.disabled = currentPage === pages.length - 1;
+
+                // 更新 URL hash
+                window.location.hash = `history-page-${currentPage + 1}`;
+            }
+
+            prevBtn.addEventListener('click', () => {
+                if (currentPage > 0) {
+                    currentPage--;
+                    updatePage();
+                }
+            });
+
+            nextBtn.addEventListener('click', () => {
+                if (currentPage < pages.length - 1) {
+                    currentPage++;
+                    updatePage();
+                }
+            });
+
+            // 鍵盤支援
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowLeft' && currentPage > 0) {
+                    currentPage--;
+                    updatePage();
+                } else if (e.key === 'ArrowRight' && currentPage < pages.length - 1) {
+                    currentPage++;
+                    updatePage();
+                }
+            });
+
+            updatePage();
+        })();
+
+        // 第二個翻頁本：性別凝視與厭女敵意
+        (function() {
+            const pages = document.querySelectorAll('#gender-mini-book .mini-book-page');
+            const prevBtn = document.getElementById('gb-prev');
+            const nextBtn = document.getElementById('gb-next');
+            const indicator = document.getElementById('gb-indicator');
+            let currentPage = 0;
+
+            function updatePage() {
+                pages.forEach((page, index) => {
+                    if (index === currentPage) {
+                        page.classList.remove('hidden');
+                        page.classList.add('current');
+                    } else {
+                        page.classList.remove('current');
+                        page.classList.add('hidden');
+                    }
+                });
+
+                indicator.textContent = `${currentPage + 1} / ${pages.length}`;
+                prevBtn.disabled = currentPage === 0;
+                nextBtn.disabled = currentPage === pages.length - 1;
+
+                // 更新 URL hash
+                window.location.hash = `gender-page-${currentPage + 1}`;
+            }
+
+            prevBtn.addEventListener('click', () => {
+                if (currentPage > 0) {
+                    currentPage--;
+                    updatePage();
+                }
+            });
+
+            nextBtn.addEventListener('click', () => {
+                if (currentPage < pages.length - 1) {
+                    currentPage++;
+                    updatePage();
+                }
+            });
+
+            // 鍵盤支援
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowLeft' && currentPage > 0) {
+                    currentPage--;
+                    updatePage();
+                } else if (e.key === 'ArrowRight' && currentPage < pages.length - 1) {
+                    currentPage++;
+                    updatePage();
+                }
+            });
+
+            updatePage();
+        })();
+    </script>
+</body>
+</html>
